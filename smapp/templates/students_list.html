@@ -1,0 +1,22 @@
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Course</th>
+        <th>Address</th>
+        <th>Actions</th>
+    </tr>
+
+    {% for s in students_list %}
+    <tr>
+        <td>{{ s.name }}</td>
+        <td>{{ s.age }}</td>
+        <td>{{ s.course }}</td>
+        <td>{{ s.address }}</td>
+        <td>
+            <a href="{% url 'update_students' s.id %}">EDIT</a>
+            <a href="{% url 'delete_students' s.id %}">DELETE</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>

@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+   <h1> welcome to web page</h1> 
+   <img src="{%static 'img/sachin.jpg'%}" alt="about us image">
+   <p>Name : {{ name }}</p>
+   <p> Age : {{ age }}</p>
+   <p> City : {{ city }}</p>
+   <p>Hobbies</p>
+   <ol>
+      {% for h in hobbies %}
+      <li>{{ h }}</li>
+      {% endfor %}
+   </ol>
+   {% if name == 'sankar'%}
+   <p> {{ name }} welcome to web page</p>
+   {% else %}
+   <p> please login the web page</p>
+   {% endif%}
+</body>
+</html>

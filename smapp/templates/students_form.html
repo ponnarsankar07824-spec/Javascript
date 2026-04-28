@@ -1,0 +1,11 @@
+<h2>Add students</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    <input type="text"name="name"placeholder="NAME"><br><br>
+    <input type="number" name="age"placeholder="AGE"><br><br>
+    <input type="text" name = "course" placeholder="course"><br><br>
+    <input type="text" name="address" placeholder="Address"><br><br>
+    <button type="submit">save</button>
+ </form>
